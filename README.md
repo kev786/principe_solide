@@ -1,4 +1,4 @@
-# exemple-solide
+#principe-solide
 
 Projet Java qui reprend les exemples du support **INF463 – Principes SOLID**
 (INF463 : Développement sous Java CMS, Université de Yaoundé I, 2026-2027).
