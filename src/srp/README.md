@@ -21,16 +21,17 @@ qu'elle est capable de **faire**.
 
 ## Compiler
 
-Depuis la racine du projet `principe-solide` :
+Depuis le dossier `src` :
 
 ```bash
-mkdir -p out
-javac -encoding UTF-8 -d out src/srp/avant/*.java src/srp/apres/*.java
+javac srp/avant/*.java srp/apres/*.java
 ```
 
 ## Exécuter
 
+Depuis le dossier `src` :
+
 ```bash
-java -cp out srp.avant.Main
-java -cp out srp.apres.MainSRP
+java srp.avant.Main
+java srp.apres.MainSRP
 ```

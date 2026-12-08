@@ -22,16 +22,17 @@ L'**abstraction** et le **polymorphisme** sont les moyens d'y parvenir.
 
 ## Compiler
 
-Depuis la racine du projet `principe-solide` :
+Depuis le dossier `src` :
 
 ```bash
-mkdir -p out
-javac -encoding UTF-8 -d out src/ocp/avant/*.java src/ocp/apres/*.java
+javac ocp/avant/*.java ocp/apres/*.java
 ```
 
 ## Exécuter
 
+Depuis le dossier `src` :
+
 ```bash
-java -cp out ocp.avant.Main
-java -cp out ocp.apres.Main
+java ocp.avant.Main
+java ocp.apres.Main
 ```

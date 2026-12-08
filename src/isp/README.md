@@ -21,16 +21,17 @@ Toute classe qui réalise une interface doit implémenter chacune de ses fonctio
 
 ## Compiler
 
-Depuis la racine du projet `principe-solide` :
+Depuis le dossier `src` :
 
 ```bash
-mkdir -p out
-javac -encoding UTF-8 -d out src/isp/avant/*.java src/isp/apres/*.java
+javac isp/avant/*.java isp/apres/*.java
 ```
 
 ## Exécuter
 
+Depuis le dossier `src` :
+
 ```bash
-java -cp out isp.avant.Main
-java -cp out isp.apres.MainISP
+java isp.avant.Main
+java isp.apres.MainISP
 ```

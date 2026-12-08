@@ -22,16 +22,17 @@ Une classe ne doit pas connaître l'implémentation de ses dépendances.
 
 ## Compiler
 
-Depuis la racine du projet `principe-solide` :
+Depuis le dossier `src` :
 
 ```bash
-mkdir -p out
-javac -encoding UTF-8 -d out src/dip/avant/*.java src/dip/apres/*.java
+javac dip/avant/*.java dip/apres/*.java
 ```
 
 ## Exécuter
 
+Depuis le dossier `src` :
+
 ```bash
-java -cp out dip.avant.Main
-java -cp out dip.apres.Main
+java dip.avant.Main
+java dip.apres.Main
 ```

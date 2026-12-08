@@ -20,16 +20,17 @@ implémentations de `A`, elles doivent pouvoir être interchangées sans affecte
 
 ## Compiler
 
-Depuis la racine du projet `principe-solide` :
+Depuis le dossier `src` :
 
 ```bash
-mkdir -p out
-javac -encoding UTF-8 -d out src/lsp/avant/*.java src/lsp/apres/*.java
+javac lsp/avant/*.java lsp/apres/*.java
 ```
 
 ## Exécuter
 
+Depuis le dossier `src` :
+
 ```bash
-java -cp out lsp.avant.Mainlsp
-java -cp out lsp.apres.Mainlsp2
+java lsp.avant.Mainlsp
+java lsp.apres.Mainlsp2
 ```

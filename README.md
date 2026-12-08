@@ -42,30 +42,31 @@ Un JDK 17 ou plus récent (`java -version` et `javac -version`). Aucun outil de 
 
 ## Compiler tout le projet
 
-Depuis la racine du projet `principe-solide` :
+Depuis le dossier `src` :
 
 ```bash
-mkdir -p out
-javac -encoding UTF-8 -d out $(find src -name "*.java")
+javac $(find . -name "*.java")
 ```
 
 ## Exécuter
 
+Depuis le dossier `src`, lancez le programme voulu :
+
 ```bash
-java -cp out srp.avant.Main
-java -cp out srp.apres.MainSRP
+java srp.avant.Main
+java srp.apres.MainSRP
 
-java -cp out ocp.avant.Main
-java -cp out ocp.apres.Main
+java ocp.avant.Main
+java ocp.apres.Main
 
-java -cp out lsp.avant.Mainlsp
-java -cp out lsp.apres.Mainlsp2
+java lsp.avant.Mainlsp
+java lsp.apres.Mainlsp2
 
-java -cp out isp.avant.Main
-java -cp out isp.apres.MainISP
+java isp.avant.Main
+java isp.apres.MainISP
 
-java -cp out dip.avant.Main
-java -cp out dip.apres.Main
+java dip.avant.Main
+java dip.apres.Main
 ```
 
 Pour compiler un seul principe, voir le `README.md` de son package.
