@@ -20,7 +20,7 @@ implémentations de `A`, elles doivent pouvoir être interchangées sans affecte
 
 ## Compiler
 
-Depuis la racine du projet `exemple-solide` :
+Depuis la racine du projet `principe-solide` :
 
 ```bash
 mkdir -p out

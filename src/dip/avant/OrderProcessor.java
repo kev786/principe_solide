@@ -1,7 +1,7 @@
 package dip.avant;
 
 public class OrderProcessor {
-    private MySQLDatabase database;
+    private final MySQLDatabase database;
 
     public OrderProcessor() {
         this.database = new MySQLDatabase();

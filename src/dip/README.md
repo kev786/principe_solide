@@ -22,7 +22,7 @@ Une classe ne doit pas connaître l'implémentation de ses dépendances.
 
 ## Compiler
 
-Depuis la racine du projet `exemple-solide` :
+Depuis la racine du projet `principe-solide` :
 
 ```bash
 mkdir -p out

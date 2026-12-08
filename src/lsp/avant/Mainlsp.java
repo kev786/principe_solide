@@ -1,7 +1,7 @@
 package lsp.avant;
 
 public class Mainlsp {
-    public static void main(String[] args) {
+    public static void main() {
         Rectangle rectangle = new Rectangle();
         rectangle.setWidth(5);
         rectangle.setHeight(4); // Attend une aire de 20

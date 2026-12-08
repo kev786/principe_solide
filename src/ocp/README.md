@@ -22,7 +22,7 @@ L'**abstraction** et le **polymorphisme** sont les moyens d'y parvenir.
 
 ## Compiler
 
-Depuis la racine du projet `exemple-solide` :
+Depuis la racine du projet `principe-solide` :
 
 ```bash
 mkdir -p out

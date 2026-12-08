@@ -21,7 +21,7 @@ Toute classe qui réalise une interface doit implémenter chacune de ses fonctio
 
 ## Compiler
 
-Depuis la racine du projet `exemple-solide` :
+Depuis la racine du projet `principe-solide` :
 
 ```bash
 mkdir -p out

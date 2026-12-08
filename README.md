@@ -3,19 +3,19 @@
 Projet Java qui reprend les exemples du support **INF463 – Principes SOLID**
 (INF463 : Développement sous Java CMS, Université de Yaoundé I, 2026-2027).
 
-**Auteur :** [Votre nom]
+**Auteur :** KOUAWA BOUDA RYAN KEVIN **Matricule :** 23U2557
 
 ## Ce qui est fait
 
 Pour chacun des cinq principes SOLID, le projet contient un package avec les exemples du cours :
 
-| Package | Principe | Exemple du cours |
-|---|---|---|
-| `srp` | Single Responsibility Principle | `Book` / `BookSRP`, `BookPrinter`, `BookSaver`, `BookBusinessLogic` |
-| `ocp` | Open-Closed Principle | `AreaCalculator` / `Shape`, `Rectangle`, `Circle` |
-| `lsp` | Liskov Substitution Principle | `Rectangle`, `Square` / `Shape` |
-| `isp` | Interface Segregation Principle | `Worker`, `HumanWorker`, `RobotWorker` / `Workable`, `Eatable` |
-| `dip` | Dependency Inversion Principle | `OrderProcessor`, `MySQLDatabase` / `Database`, `MongoDBDatabase` |
+| Package | Principe                        | Exemple du cours                                                    |
+| ------- | ------------------------------- | ------------------------------------------------------------------- |
+| `srp`   | Single Responsibility Principle | `Book` / `BookSRP`, `BookPrinter`, `BookSaver`, `BookBusinessLogic` |
+| `ocp`   | Open-Closed Principle           | `AreaCalculator` / `Shape`, `Rectangle`, `Circle`                   |
+| `lsp`   | Liskov Substitution Principle   | `Rectangle`, `Square` / `Shape`                                     |
+| `isp`   | Interface Segregation Principle | `Worker`, `HumanWorker`, `RobotWorker` / `Workable`, `Eatable`      |
+| `dip`   | Dependency Inversion Principle  | `OrderProcessor`, `MySQLDatabase` / `Database`, `MongoDBDatabase`   |
 
 Dans chaque package :
 
@@ -26,7 +26,7 @@ Dans chaque package :
 ## Structure
 
 ```
-exemple-solide/
+principe-solide/
 ├── README.md
 └── src/
     ├── srp/  (README.md, avant/, apres/)
@@ -42,7 +42,7 @@ Un JDK 17 ou plus récent (`java -version` et `javac -version`). Aucun outil de 
 
 ## Compiler tout le projet
 
-Depuis la racine du projet `exemple-solide` :
+Depuis la racine du projet `principe-solide` :
 
 ```bash
 mkdir -p out

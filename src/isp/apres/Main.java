@@ -1,7 +1,7 @@
 package isp.apres;
 
-public class MainISP {
-    public static void main(String[] args) {
+public class Main {
+    public static void main() {
         HumanWorker human = new HumanWorker();
         human.work();
         human.eat();

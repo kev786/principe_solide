@@ -1,7 +1,7 @@
 package isp.avant;
 
 public class Main {
-    public static void main(String[] args) {
+    public static void main() {
         Worker human = new HumanWorker();
         human.work();
         human.eat();

@@ -1,7 +1,7 @@
 package dip.apres;
 
 public class OrderProcessor {
-    private Database database;
+    private final Database database;
 
     public OrderProcessor(Database database) {
         this.database = database;

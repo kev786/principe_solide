@@ -1,7 +1,7 @@
 package lsp.apres;
 
 class Square implements Shape {
-    private int side;
+    private final int side;
 
     public Square(int side) {
         this.side = side;

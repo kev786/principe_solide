@@ -1,8 +1,8 @@
 package lsp.apres;
 
 class Rectangle implements Shape {
-    private int width;
-    private int height;
+    private final int width;
+    private final int height;
 
     public Rectangle(int width, int height) {
         this.width = width;

@@ -21,7 +21,7 @@ qu'elle est capable de **faire**.
 
 ## Compiler
 
-Depuis la racine du projet `exemple-solide` :
+Depuis la racine du projet `principe-solide` :
 
 ```bash
 mkdir -p out
